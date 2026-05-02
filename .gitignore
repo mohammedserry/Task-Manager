@@ -1,0 +1,96 @@
+# ============================================================
+# ROOT
+# ============================================================
+.env
+*.log
+
+# ============================================================
+# LARAVEL API
+# ============================================================
+
+# Environment
+laravel-api/.env
+laravel-api/.env.backup
+laravel-api/.env.production
+
+# Dependencies
+laravel-api/vendor/
+
+# Laravel generated / cache
+laravel-api/bootstrap/cache/*.php
+laravel-api/storage/framework/cache/data/*
+laravel-api/storage/framework/sessions/*
+laravel-api/storage/framework/views/*
+laravel-api/storage/framework/testing/*
+laravel-api/storage/logs/*.log
+laravel-api/storage/app/public/*
+laravel-api/storage/app/private/*
+laravel-api/storage/pail/*
+
+# Swagger generated docs
+laravel-api/storage/api-docs/api-docs.json
+laravel-api/storage/api-docs/api-docs.yaml
+
+# PHPUnit
+laravel-api/.phpunit.result.cache
+laravel-api/.phpunit.cache/
+
+# Node (Laravel Mix / Vite)
+laravel-api/node_modules/
+laravel-api/public/hot
+laravel-api/public/storage
+laravel-api/public/build/
+
+# IDE
+laravel-api/.idea/
+laravel-api/.vscode/
+laravel-api/*.sublime-project
+laravel-api/*.sublime-workspace
+
+# OS
+laravel-api/.DS_Store
+laravel-api/Thumbs.db
+
+# ============================================================
+# NODE.JS SERVICE
+# ============================================================
+
+# Environment
+nodejs-service/.env
+nodejs-service/.env.production
+
+# Dependencies
+nodejs-service/node_modules/
+
+# Logs
+nodejs-service/logs/
+nodejs-service/*.log
+nodejs-service/npm-debug.log*
+nodejs-service/yarn-debug.log*
+nodejs-service/yarn-error.log*
+
+# Build output
+nodejs-service/dist/
+nodejs-service/build/
+
+# Coverage
+nodejs-service/coverage/
+nodejs-service/.nyc_output/
+
+# IDE
+nodejs-service/.idea/
+nodejs-service/.vscode/
+
+# OS
+nodejs-service/.DS_Store
+nodejs-service/Thumbs.db
+
+# ============================================================
+# GLOBAL
+# ============================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
